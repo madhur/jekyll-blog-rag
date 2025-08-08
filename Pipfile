@@ -1,0 +1,17 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+boto3 = "*"
+numpy = "*"
+tiktoken = "*"
+sentence-transformers = "*"
+faiss-cpu = "*"
+python-frontmatter = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
